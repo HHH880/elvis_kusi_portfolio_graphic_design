@@ -40,8 +40,10 @@ export default function ProjectModal({ project, onClose }: ProjectModalProps) {
           <div className="flex items-center gap-3">
             <a
               href={project.img}
+              target="_blank"
+              rel="noopener noreferrer"
               download={`${project.id}.jpg`}
-              title="Download image"
+              title="Open / Download image"
               className="p-2 text-[var(--muted)] hover:text-[var(--ink)] hover:bg-[var(--warm)] rounded transition-colors text-xs flex items-center gap-1.5"
             >
               <Download className="w-4 h-4" />

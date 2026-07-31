@@ -10,7 +10,7 @@ export const PROJECTS: Project[] = [
     client: 'Alumni Relations',
     year: '2025',
     role: 'Lead Brand Designer',
-    img: '/DONE/alumni.jpg',
+    img: 'https://raw.githubusercontent.com/HHH880/portfolio_graphic_Design/main/DONE/ALUMNI.jpg',
     aspectRatio: '16/10',
     featured: true
   },
@@ -23,7 +23,7 @@ export const PROJECTS: Project[] = [
     client: 'Creative Studio',
     year: '2025',
     role: 'Visual Designer',
-    img: '/DONE/2-copy.jpg',
+    img: 'https://raw.githubusercontent.com/HHH880/portfolio_graphic_Design/main/DONE/2%20copy.jpg',
     aspectRatio: '3/4',
     featured: true
   },
@@ -36,7 +36,7 @@ export const PROJECTS: Project[] = [
     client: 'Editorial House',
     year: '2024',
     role: 'Layout & Typography Designer',
-    img: '/DONE/book-copy.jpg',
+    img: 'https://raw.githubusercontent.com/HHH880/portfolio_graphic_Design/main/DONE/BOOK%20copy.jpg',
     aspectRatio: '4/5'
   },
   {
@@ -48,7 +48,7 @@ export const PROJECTS: Project[] = [
     client: 'Decor Studio',
     year: '2024',
     role: 'Brand Designer',
-    img: '/DONE/decor-copy.jpg',
+    img: 'https://raw.githubusercontent.com/HHH880/portfolio_graphic_Design/main/DONE/DECOR%20copy.jpg',
     aspectRatio: '4/5'
   },
   {
@@ -60,7 +60,7 @@ export const PROJECTS: Project[] = [
     client: 'Studio North',
     year: '2024',
     role: 'Visual Designer',
-    img: '/DONE/design-copy.jpg',
+    img: 'https://raw.githubusercontent.com/HHH880/portfolio_graphic_Design/main/DONE/DESIGN%20copy.jpg',
     aspectRatio: '4/5'
   },
   {
@@ -72,7 +72,7 @@ export const PROJECTS: Project[] = [
     client: 'Packaging Lab',
     year: '2026',
     role: 'Packaging Designer',
-    img: '/DONE/regular.jpg',
+    img: 'https://raw.githubusercontent.com/HHH880/portfolio_graphic_Design/main/DONE/Regular.jpg',
     aspectRatio: '3/4'
   },
   {
@@ -84,7 +84,7 @@ export const PROJECTS: Project[] = [
     client: 'Campaign Team',
     year: '2026',
     role: 'Brand Designer',
-    img: '/DONE/1-copy.jpg',
+    img: 'https://raw.githubusercontent.com/HHH880/portfolio_graphic_Design/main/DONE/1%20copy.jpg',
     aspectRatio: '16/10',
     featured: true
   },
@@ -97,7 +97,7 @@ export const PROJECTS: Project[] = [
     client: 'Boa-Me Studio',
     year: '2026',
     role: 'Brand Designer',
-    img: '/DONE/boa-me-copy.jpg',
+    img: 'https://raw.githubusercontent.com/HHH880/portfolio_graphic_Design/main/DONE/BOA-ME%20copy.jpg',
     aspectRatio: '3/4'
   },
   {
@@ -109,7 +109,7 @@ export const PROJECTS: Project[] = [
     client: 'Mk#1',
     year: '2024',
     role: 'Visual Designer',
-    img: '/DONE/mk1.jpg',
+    img: 'https://raw.githubusercontent.com/HHH880/portfolio_graphic_Design/main/DONE/MK%231.jpg',
     aspectRatio: '4/5'
   },
   {
@@ -121,7 +121,7 @@ export const PROJECTS: Project[] = [
     client: 'Seasonal Studio',
     year: '2025',
     role: 'Print Designer',
-    img: '/DONE/mother-day-comppsa-copy.jpg',
+    img: 'https://raw.githubusercontent.com/HHH880/portfolio_graphic_Design/main/DONE/MOTHER%20DAY%20COMPPSA%20copy.jpg',
     aspectRatio: '3/4'
   },
   {
@@ -133,7 +133,7 @@ export const PROJECTS: Project[] = [
     client: 'Independent Project',
     year: '2026',
     role: 'Brand Designer',
-    img: '/DONE/solo.jpg',
+    img: 'https://raw.githubusercontent.com/HHH880/portfolio_graphic_Design/main/DONE/SOLO.jpg',
     aspectRatio: '3/4'
   },
   {
@@ -145,7 +145,7 @@ export const PROJECTS: Project[] = [
     client: 'Teein',
     year: '2026',
     role: 'Digital Designer',
-    img: '/DONE/teein.jpg',
+    img: 'https://raw.githubusercontent.com/HHH880/portfolio_graphic_Design/main/DONE/teein.jpg',
     aspectRatio: '4/5'
   },
   {
@@ -157,7 +157,7 @@ export const PROJECTS: Project[] = [
     client: 'Campaign Team',
     year: '2026',
     role: 'Campaign Designer',
-    img: '/DONE/vote-yes-copy.jpg',
+    img: 'https://raw.githubusercontent.com/HHH880/portfolio_graphic_Design/main/DONE/VOTE%20YES%20copy.jpg',
     aspectRatio: '4/5'
   },
   {
@@ -169,7 +169,7 @@ export const PROJECTS: Project[] = [
     client: 'FinCorp Ghana',
     year: '2025',
     role: 'Graphic Designer',
-    img: '/DONE/finan-copy.jpg',
+    img: 'https://raw.githubusercontent.com/HHH880/portfolio_graphic_Design/main/DONE/FINAN%20copy.jpg',
     aspectRatio: '3/4'
   },
   {
@@ -181,7 +181,7 @@ export const PROJECTS: Project[] = [
     client: 'Intent Co',
     year: '2025',
     role: 'Creative Director',
-    img: '/DONE/intent-copy.jpg',
+    img: 'https://raw.githubusercontent.com/HHH880/portfolio_graphic_Design/main/DONE/INTENT%20copy.jpg',
     aspectRatio: '3/4'
   }
 ];

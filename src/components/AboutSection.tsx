@@ -15,13 +15,13 @@ export default function AboutSection() {
         >
           <div className="relative border border-[var(--border)] bg-[var(--cream2)] aspect-[3/4] overflow-hidden group">
             <img
-              src="/ME.jpeg"
+              src="https://raw.githubusercontent.com/HHH880/portfolio_graphic_Design/main/ME.jpeg"
               alt="Elvis Kusi"
               onError={(e) => {
                 const target = e.currentTarget;
                 if (!target.dataset.retried) {
                   target.dataset.retried = 'true';
-                  target.src = '/me.jpeg';
+                  target.src = '/ME.jpeg';
                 }
               }}
               className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
