@@ -17,6 +17,13 @@ export default function AboutSection() {
             <img
               src="/ME.jpeg"
               alt="Elvis Kusi"
+              onError={(e) => {
+                const target = e.currentTarget;
+                if (!target.dataset.retried) {
+                  target.dataset.retried = 'true';
+                  target.src = '/me.jpeg';
+                }
+              }}
               className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
             />
             <div className="absolute bottom-6 left-0 bg-[var(--ink)] text-[var(--cream)] px-5 py-2 text-[9px] tracking-[0.4em] uppercase font-medium">
