@@ -10,7 +10,7 @@ export const PROJECTS: Project[] = [
     client: 'Alumni Relations',
     year: '2025',
     role: 'Lead Brand Designer',
-    img: '/DONE/ALUMNI.jpg',
+    img: '/DONE/alumni.jpg',
     aspectRatio: '16/10',
     featured: true
   },
@@ -23,7 +23,7 @@ export const PROJECTS: Project[] = [
     client: 'Creative Studio',
     year: '2025',
     role: 'Visual Designer',
-    img: '/DONE/2 copy.jpg',
+    img: '/DONE/2-copy.jpg',
     aspectRatio: '3/4',
     featured: true
   },
@@ -36,7 +36,7 @@ export const PROJECTS: Project[] = [
     client: 'Editorial House',
     year: '2024',
     role: 'Layout & Typography Designer',
-    img: '/DONE/BOOK copy.jpg',
+    img: '/DONE/book-copy.jpg',
     aspectRatio: '4/5'
   },
   {
@@ -48,7 +48,7 @@ export const PROJECTS: Project[] = [
     client: 'Decor Studio',
     year: '2024',
     role: 'Brand Designer',
-    img: '/DONE/DECOR copy.jpg',
+    img: '/DONE/decor-copy.jpg',
     aspectRatio: '4/5'
   },
   {
@@ -60,7 +60,7 @@ export const PROJECTS: Project[] = [
     client: 'Studio North',
     year: '2024',
     role: 'Visual Designer',
-    img: '/DONE/DESIGN copy.jpg',
+    img: '/DONE/design-copy.jpg',
     aspectRatio: '4/5'
   },
   {
@@ -72,7 +72,7 @@ export const PROJECTS: Project[] = [
     client: 'Packaging Lab',
     year: '2026',
     role: 'Packaging Designer',
-    img: '/DONE/Regular.jpg',
+    img: '/DONE/regular.jpg',
     aspectRatio: '3/4'
   },
   {
@@ -84,7 +84,7 @@ export const PROJECTS: Project[] = [
     client: 'Campaign Team',
     year: '2026',
     role: 'Brand Designer',
-    img: '/DONE/1 copy.jpg',
+    img: '/DONE/1-copy.jpg',
     aspectRatio: '16/10',
     featured: true
   },
@@ -97,7 +97,7 @@ export const PROJECTS: Project[] = [
     client: 'Boa-Me Studio',
     year: '2026',
     role: 'Brand Designer',
-    img: '/DONE/BOA-ME copy.jpg',
+    img: '/DONE/boa-me-copy.jpg',
     aspectRatio: '3/4'
   },
   {
@@ -109,7 +109,7 @@ export const PROJECTS: Project[] = [
     client: 'Mk#1',
     year: '2024',
     role: 'Visual Designer',
-    img: '/DONE/MK#1.jpg',
+    img: '/DONE/mk1.jpg',
     aspectRatio: '4/5'
   },
   {
@@ -121,7 +121,7 @@ export const PROJECTS: Project[] = [
     client: 'Seasonal Studio',
     year: '2025',
     role: 'Print Designer',
-    img: '/DONE/MOTHER DAY COMPPSA copy.jpg',
+    img: '/DONE/mother-day-comppsa-copy.jpg',
     aspectRatio: '3/4'
   },
   {
@@ -133,7 +133,7 @@ export const PROJECTS: Project[] = [
     client: 'Independent Project',
     year: '2026',
     role: 'Brand Designer',
-    img: '/DONE/SOLO.jpg',
+    img: '/DONE/solo.jpg',
     aspectRatio: '3/4'
   },
   {
@@ -157,7 +157,7 @@ export const PROJECTS: Project[] = [
     client: 'Campaign Team',
     year: '2026',
     role: 'Campaign Designer',
-    img: '/DONE/VOTE YES copy.jpg',
+    img: '/DONE/vote-yes-copy.jpg',
     aspectRatio: '4/5'
   },
   {
@@ -169,7 +169,7 @@ export const PROJECTS: Project[] = [
     client: 'FinCorp Ghana',
     year: '2025',
     role: 'Graphic Designer',
-    img: '/DONE/FINAN copy.jpg',
+    img: '/DONE/finan-copy.jpg',
     aspectRatio: '3/4'
   },
   {
@@ -181,7 +181,7 @@ export const PROJECTS: Project[] = [
     client: 'Intent Co',
     year: '2025',
     role: 'Creative Director',
-    img: '/DONE/INTENT copy.jpg',
+    img: '/DONE/intent-copy.jpg',
     aspectRatio: '3/4'
   }
 ];
